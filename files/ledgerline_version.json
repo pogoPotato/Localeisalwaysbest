@@ -1,8 +1,9 @@
 {
-    "app":  "LedgerLine",
-    "version":  "4.2.1",
-    "date":  "2026-12-19T04:36:00.4217869Z",
-    "windows":  "https://github.com/pogoPotato/Localeisalwaysbest/releases/download/ledgerline/Ledgerline-Setup-4.2.1.exe",
-    "linux":  "https://github.com/pogoPotato/Localeisalwaysbest/releases/download/ledgerline/Ledgerline-4.2.1.tar.gz",
-    "commit":  "c793fb0"
+  "app": "LedgerLine",
+  "version": "4.3.0",
+  "date": "2026-12-19T05:29:49.044Z",
+  "windows": "https://github.com/pogoPotato/Localeisalwaysbest/releases/download/ledgerline/Ledgerline-Setup-4.3.0.exe",
+  "appimage": "https://github.com/pogoPotato/Localeisalwaysbest/releases/download/ledgerline/Ledgerline-4.3.0.AppImage",
+  "linux": "https://github.com/pogoPotato/Localeisalwaysbest/releases/download/ledgerline/Ledgerline-4.3.0.tar.gz",
+  "commit": "78792ec"
 }
