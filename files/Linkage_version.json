@@ -1,6 +1,6 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "apkUrl": "https://raw.githubusercontent.com/pogoPotato/Localeisalwaysbest/main/files/Linkage.apk",
-  "notes": "Group calls rebuilt: everyone connects through one fast media server, so group video and voice calls connect reliably, and you can share your screen (in voice calls too). Desktop notifications fixed on the web app. This update is required so your phone joins the same group calls as everyone else.",
+  "notes": "Group calls now work like LedgerLine: share your screen while everyone still sees your face, several people can share at once, tap any tile to pin it, and share sound from the web. Chat @mentions in groups: type @ to mention someone and they get a 'mentioned you' notification. This update is required so your phone sees everyone's shared screens.",
   "mandatory": true
 }
